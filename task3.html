@@ -1,35 +1,84 @@
- <!DOCTYPE html>
- <html lang="en">
- <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=, initial-scale=1.0">
-    <title>Document</title>
- </head>
- <body>
 
-    <form action="">
-        <table>
-            <tr>
-                <th="colspan=2">
-                    <h2>fill the form below</h2>
-                </th>
-            <td></td>
-            <td></td>
-            <td></td>
-            <td></td>
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Student Feedback Form</title>
+</head>
+
+<body>
+
+<form>
+    <table border="3" cellpadding="10" cellspacing="3"
+           align="center" bgcolor="#ccfff2">
+
+        <tr>
+            <th colspan="2">
+                <h2>Fill the form below</h2>
+            </th>
         </tr>
+
+        <tr>
+            <td><b>Name</b></td>
+            <td>
+                <input type="text" name="name">
+            </td>
+        </tr>
+
+        <tr>
+            <td><b>Password</b></td>
+            <td>
+                <input type="password" name="password">
+            </td>
+        </tr>
+
+        <tr>
+            <td><b>Feedback</b></td>
+            <td>
+                <textarea name="feedback"
+                          rows="6" cols="40"></textarea>
+            </td>
+        </tr>
+
+        <tr>
+            <td><b>Gender</b></td>
+            <td>
+                <input type="radio" name="gender" value="Male">
+                Male
+
+                <input type="radio" name="gender" value="Female">
+                Female
+            </td>
+        </tr>
+
+        <tr>
+            <td><b>Subject</b></td>
+            <td>
+                <input type="checkbox" name="subject" value="Web">
+                Web
+
+                <input type="checkbox" name="subject" value="Math">
+                Math
+
+                <input type="checkbox" name="subject" value="Graphics">
+                Graphics
+
+                <input type="checkbox" name="subject" value="English">
+                English
+            </td>
+        </tr>
+
         <tr>
             <td></td>
-            <td></td>
-            <td></td>
-            <td></td>
+            <td align="center">
+                <input type="reset" value="Reset All">
+
+                <input type="submit"
+                       value="Submit Above Details">
+            </td>
         </tr>
-        <tr>
-            <td></td>
-            <td></td>
-            <td></td>
-            <td></td>
-        </tr></table>
-    </form>
-     </body>
- </html>
+
+    </table>
+</form>
+
+</body>
+</html>
