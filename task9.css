@@ -1,0 +1,80 @@
+
+body {
+    background-color: #211006;
+    margin: 0;
+    position: static;
+}
+
+.heading {
+    background-color: #3b1e0b;
+    color: white;
+    text-align: center;
+    padding: 15px;
+    position: sticky;
+    top: 0;
+}
+
+.board {
+    width: 512px;
+    height: 512px;
+    margin: 40px auto;
+    padding: 0;
+    position: relative;
+    background-color: black;
+}
+
+table {
+    width: 512px;
+    height: 512px;
+    border-spacing: 0;
+}
+
+td {
+    width: 64px;
+    height: 64px;
+    border: 1px solid #302013;
+    position: relative;
+}
+
+tr:nth-child(odd) td:nth-child(odd),
+tr:nth-child(even) td:nth-child(even) {
+    background-color: #a1845f;
+}
+
+tr:nth-child(odd) td:nth-child(even),
+tr:nth-child(even) td:nth-child(odd) {
+    background-color: #201307;
+}
+
+.black {
+    width: 30px;
+    height: 30px;
+    background-color: #080d12;
+    border: 3px solid #393939;
+    border-radius: 50%;
+
+    position: absolute;
+    top: 15px;
+    left: 15px;
+}
+
+.gold {
+    width: 30px;
+    height: 30px;
+    background-color: goldenrod;
+    border: 3px solid #f3d28a;
+    border-radius: 50%;
+
+    position: absolute;
+    top: 15px;
+    left: 15px;
+}
+
+.fixed-note {
+    background-color: #3b1e0b;
+    color: white;
+    padding: 10px;
+    position: fixed;
+    bottom: 0;
+    right: 10px;
+}
