@@ -1,0 +1,140 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background: black;
+    overflow: hidden;
+}
+
+.space {
+    width: 100%;
+    height: 100vh;
+
+    position: relative;
+
+    background-image: url("space-background.jpg");
+    background-size: 100% 100%;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+
+.sun {
+    width: 100px;
+    height: 100px;
+
+    position: absolute;
+    left: 50%;
+    top: 50%;
+
+    transform: translate(-50%, -50%);
+
+    border-radius: 50%;
+    background: radial-gradient(circle, yellow, orange, #ff4500);
+
+    box-shadow: 0 0 40px orange, 0 0 80px orange;
+}
+
+.orbit {
+    position: absolute;
+
+    left: 50%;
+    top: 50%;
+
+    border-radius: 50%;
+
+    animation: revolve linear infinite;
+}
+
+.orbit img {
+    position: absolute;
+
+    width: 30px;
+    height: 30px;
+
+    object-fit: contain;
+
+    top: 0;
+    left: 50%;
+
+    transform: translate(-50%, -50%);
+}
+
+.mercury-orbit {
+    width: 160px;
+    height: 100px;
+    margin-left: -80px;
+    margin-top: -50px;
+    animation-duration: 5s;
+}
+
+.venus-orbit {
+    width: 240px;
+    height: 150px;
+    margin-left: -120px;
+    margin-top: -75px;
+    animation-duration: 8s;
+}
+
+.earth-orbit {
+    width: 320px;
+    height: 200px;
+    margin-left: -160px;
+    margin-top: -100px;
+    animation-duration: 12s;
+}
+
+.mars-orbit {
+    width: 400px;
+    height: 250px;
+    margin-left: -200px;
+    margin-top: -125px;
+    animation-duration: 16s;
+}
+
+.jupiter-orbit {
+    width: 500px;
+    height: 310px;
+    margin-left: -250px;
+    margin-top: -155px;
+    animation-duration: 22s;
+}
+
+.saturn-orbit {
+    width: 600px;
+    height: 370px;
+    margin-left: -300px;
+    margin-top: -185px;
+    animation-duration: 28s;
+}
+
+.uranus-orbit {
+    width: 700px;
+    height: 430px;
+    margin-left: -350px;
+    margin-top: -215px;
+    animation-duration: 34s;
+}
+
+.neptune-orbit {
+    width: 800px;
+    height: 490px;
+    margin-left: -400px;
+    margin-top: -245px;
+    animation-duration: 40s;
+}
+
+@keyframes revolve {
+
+    from {
+        transform: rotate(0deg);
+    }
+
+    to {
+        transform: rotate(360deg);
+    }
+
+}

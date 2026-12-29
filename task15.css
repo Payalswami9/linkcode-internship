@@ -1,0 +1,63 @@
+body {
+    margin: 0;
+    padding: 20px;
+    background: linear-gradient(to right, #b93131, #d4f078);
+    font-family: Arial;
+}
+
+h1 {
+    text-align: center;
+    color: #030303;
+    margin-bottom: 40px;
+}
+
+.container {
+    text-align: center;
+}
+
+.card {
+    display: inline-block;
+    width: 250px;
+    height: 100px;
+    background-color: #e9f7ef;
+    margin: 10px;
+    padding: 10px;
+    text-align: left;
+    border-radius: 8px;
+    box-shadow: 0px 2px 5px rgb(55, 54, 54);
+    transition: 0.4s;
+}
+
+.card h3 {
+    color: #000000;
+    font-size: 18px;
+}
+
+.card p {
+    font-size: 12px;
+}
+
+.shadow:hover {
+    box-shadow: 0px 10px 20px rgb(27, 27, 27);
+}
+
+.move:hover {
+    transform: translateY(-10px);
+}
+
+.rotate:hover {
+    transform: rotate(5deg);
+}
+
+.shrink:hover {
+    transform: scale(0.9);
+}
+
+.grow:hover {
+    transform: scale(1.1);
+}
+
+.pulse:hover {
+    transform: scale(1.1);
+    box-shadow: 0px 5px 20px rgb(0, 0, 0);
+}
