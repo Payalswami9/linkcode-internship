@@ -1,0 +1,71 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background: #e9e9ed;
+    font-family: Arial, sans-serif;
+    min-height: 100vh;
+    padding: 120px 7%;
+}
+
+.navbar {
+    width: 100%;
+    height: 80px;
+
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+    padding: 0 18px;
+
+    background: rgba(156, 155, 155, 0.35);
+
+    border: 2px solid rgba(255, 255, 255, 0.8);
+    border-radius: 50px;
+
+    box-shadow:
+        0 10px 25px rgba(0, 0, 0, 0.12),
+}
+
+.logo {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+
+    font-size: 20px;
+    font-weight:bold ;
+    color: rgb(0, 0, 0);
+}
+
+.apple-icon {
+    font-size: 30px;
+}
+
+.menu {
+    display: flex;
+    align-items: center;
+    gap: 45px;
+}
+
+.menu a {
+    color: #555;
+    font-size: 19px;
+}
+
+.get-started {
+    background: black;
+    color: white;
+
+    border: none;
+    border-radius: 40px;
+
+    padding: 15px 32px;
+
+    font-size: 17px;
+    font-weight: bold;
+}
+
